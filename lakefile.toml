@@ -1,0 +1,25 @@
+name = "SimplyBranched"
+version = "0.1.0"
+defaultTargets = ["SimplyBranched", "Solution"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "Stacks"
+git = "https://github.com/AxiomMath/Stacks"
+rev = "f56a316ddf7a930906d88b78d6f9a2668cffd0cf"
+
+[[lean_lib]]
+name = "SimplyBranched"
+
+[[lean_lib]]
+name = "ChallengeDefs"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SimplyBranchedChallenge.theorem_1_1",
+    "SimplyBranchedChallenge.proposition_1_2",
+    "SimplyBranchedChallenge.corollary_1_3",
+    "SimplyBranchedChallenge.theorem_2_7",
+    "SimplyBranchedChallenge.proposition_2_8",
+    "SimplyBranchedChallenge.isOpen_simplyBranched",
+    "SimplyBranchedChallenge.lemma_3_1",
+    "SimplyBranchedChallenge.proposition_3_2",
+    "SimplyBranchedChallenge.ddmm_theorem_11_3",
+    "SimplyBranchedChallenge.kisin_local_constancy"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}
